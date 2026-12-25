@@ -24,31 +24,40 @@ In sessions 1–9 you built models by connecting operators in AI Studio. In sess
 | 📥 | **S10** · Python for data mining | Mon 14 / Wed 16 Dec | From clicks to code: get any data in — and out | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s10-python-for-data-mining.ipynb) |
 | 🔍 | **S11** · pandas, EDA & statistics | Mon 21 Dec · Zoom | 119,390 hotel bookings: which patterns are real? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s11-pandas-eda-statistics.ipynb) |
 | 🧹 | **S12** · Data preparation | Wed 23 Dec · Zoom | Model-ready data — without cheating | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s12-data-preparation.ipynb) |
-| ⚖️ | **S13** · Models & generalisation | Mon 4 / Wed 6 Jan | Underfitting or overfitting? Models for data they have never seen | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s13-models-generalisation.ipynb) |
-| 🚀 | **S14** · XGBoost, AutoML & deep learning | Mon 11 / Wed 13 Jan | Boosting, decisions made with money — you vs. AutoML | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s14-xgboost-automl.ipynb) |
+| ⚖️ | **S13** · Models & generalisation | Mon 4 / Wed 6 Jan | Four models, one fair comparison: which one works on data it has never seen? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s13-models-generalisation.ipynb) |
+| 🚀 | **S14** · XGBoost, AutoML & thresholds | Mon 11 / Wed 13 Jan | You vs. AutoML, and a threshold chosen in euros | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s14-xgboost-automl.ipynb) |
 | 🏆 | **Homework 3** · Beat the AutoML | due Sun 17 Jan 2027 | Your Homework 1 problem — now in Python, against AutoML | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/beat-the-automl.ipynb) |
 
 ## ▶️ Start in two minutes
 
 1. Click **Open in Colab** next to your session — nothing to install, it runs in your browser.
 2. **File → Save a copy in Drive** — now the notebook is yours and every change is saved.
-3. Run the first cells (🧰 *Course helpers*, ⚙️ *Setup*) and work from top to bottom. Lost the connection? *Runtime → Run before* brings you back.
+3. Run the cells from top to bottom with **Shift + Enter**. Lost the connection? *Runtime → Run before* brings you back.
 
 ## 🧭 Two lanes × two lenses
 
 | | 💻 Business informatics | 📈 Economics with data analysis |
 |---|---|---|
-| **New to Python** | 🟢 Core — your SQL is a head start: `groupby` is GROUP BY, `merge` is JOIN | 🟢 Core for the code — your statistics is an advantage: read the 📈 boxes, try the 🧠 questions |
-| **Already coding** | 🚀 Fast lane — start with the 💻 challenges: SQL on DataFrames, pipelines you can ship, tests for ML code | 🚀 Fast lane — start with the 📈 challenges: bootstrap, permutation tests, why an explanation is not a cause |
+| **New to Python** | 🟢 Core — your SQL is a head start: `groupby` is GROUP BY, `merge` is JOIN | 🟢 Core for the code — your statistics is an advantage when we read results and compare models |
+| **Already coding** | 🚀 Fast lane — start with the 💻 challenges: SQL on DataFrames, data contracts, tests for ML code | 🚀 Fast lane — start with the 📈 challenges: bootstrap, permutation tests, why an explanation is not a cause |
 
-Everyone shares the same 🟢 **core** (Parts A and B). The 🚀 **fast lane** adds side quests and **Part C · Advanced track**: 35 challenges across the five sessions. Nothing marked 🚀 is graded.
+Everyone shares the same 🟢 **core**, the session notebooks listed under *The route*. The 🚀 **fast lane** adds 28 challenges and one lab. Nothing marked 🚀 is graded.
 
-## 🔤 Inside every notebook
+| Session | 🚀 Where you find the challenges |
+|---|---|
+| S10 | Part C of the [S10 notebook](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s10-python-for-data-mining.ipynb). Set `RUN_EXTENSIONS` to `True` first |
+| S11 | Part C of the [earlier S11 notebook](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/f11148fc470b5ef9ba71db6a398be310e4a6377f/notebooks/s11-pandas-eda-statistics.ipynb). Set `RUN_EXTENSIONS` to `True` first |
+| S12 | [Ames Housing lab](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s12-advanced.ipynb) |
+| S13 | [Extra practice for S13](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s13-advanced.ipynb) |
+| S14 | [Extra practice for S14](https://colab.research.google.com/github/urosgodnov/dm-2627-python/blob/main/notebooks/s14-advanced.ipynb) |
 
-| | | | |
-|---|---|---|---|
-| 🔮 **Predict** before you run | 🧪 **Try it** — a short exercise | ✏️ **TODO** — your task in Part B | ✅ ❌ ⏳ **Instant checks** — "Run all" never crashes |
-| 🛟 **Rescue** cells — never stay stuck | 🚀 **Fast lane** — optional, harder | 📈 💻 **Two lenses** — economics or informatics | 🧠 **Think** — questions without code |
+## 🔤 Inside the notebooks
+
+| | |
+|---|---|
+| **Your turn** | Short exercises. Replace the dots or complete the starter lines, then run the cell |
+| **Checks** | Most exercises tell you at once whether your answer is right |
+| **Optional** | Extra tasks for those who finish early |
 
 ## 📦 Data
 
